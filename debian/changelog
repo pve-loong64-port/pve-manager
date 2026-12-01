@@ -1,3 +1,9 @@
+pve-manager (9.3.1+loong1+lats1) trixie; urgency=medium
+
+  * ui: qemu: add optional lats support for emulating x86_64 on loongarch64.
+
+ -- Kaiyang Wu <wukaiyang@loongfans.cn>  Tue, 01 Dec 2026 09:23:20 +0100
+
 pve-manager (9.3.1+loong1) trixie; urgency=medium
 
   * ui: vm create: do not pre-enroll keys for loongarch64 VMs.
