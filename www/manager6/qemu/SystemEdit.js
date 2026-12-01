@@ -131,6 +131,7 @@ Ext.define('PVE.qemu.SystemInputPanel', {
                 nodename: '{nodename}',
                 hidden: '{!efi}',
                 disabled: '{!efidisk}',
+                architecture: '{current.architecture}',
             },
             autoSelect: false,
             disabled: true,
