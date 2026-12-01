@@ -1,3 +1,9 @@
+pve-manager (9.3.1+loong2+lats1) trixie; urgency=medium
+
+  * ui: qemu: add optional lats support for emulating x86_64 on loongarch64.
+
+ -- Kaiyang Wu <wukaiyang@loongfans.cn>  Fri, 11 Dec 2026 15:34:20 +0800
+
 pve-manager (9.3.1+loong2) trixie; urgency=medium
 
   * use ProcFSTools to detect hardware virtualization support. 
