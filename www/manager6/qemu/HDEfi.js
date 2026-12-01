@@ -49,6 +49,15 @@ Ext.define('PVE.qemu.EFIDiskInputPanel', {
         me.callParent(arguments);
     },
 
+    setArchitecture: function (architecture) {
+        let me = this;
+
+        // Microsoft keys are useless for loongarch64
+        if (architecture === 'loongarch64') {
+            me.down('proxmoxcheckbox[name=preEnrolledKeys]').setRawValue(false);
+        }
+    },
+
     initComponent: function () {
         var me = this;
 
