@@ -1,3 +1,9 @@
+pve-manager (9.3.1+loong2) trixie; urgency=medium
+
+  * use ProcFSTools to detect hardware virtualization support. 
+
+ -- Kaiyang Wu <wukaiyang@loongfans.cn>  Fri, 11 Dec 2026 07:40:13 +0100
+
 pve-manager (9.3.1+loong1) trixie; urgency=medium
 
   * ui: vm create: do not pre-enroll keys for loongarch64 VMs.
